@@ -52,7 +52,7 @@ export const PROJECTS: Project[] = [
         href: "https://github.com/SaraAlaaAbdelhady/Online-Store",
       },
     ],
-    video: "../../public/OnlineStore-compressed.mp4",
+    video: "https://res.cloudinary.com/wqhkwo7c/video/upload/v1796726014/OnlineStore-compressed.mp4",
     poster: "../../public/OnlineStorePoster.jpg",
     imageAlt: "Screenshot of the Online Store orders page",
   },
@@ -85,7 +85,7 @@ export const PROJECTS: Project[] = [
       "File Handling",
     ],
     links: [],
-    video: "../../public/AdminDashboard-compressed.mp4",
+    video: "https://res.cloudinary.com/wqhkwo7c/video/upload/v1796725779/AdminDashboard-compressed.mp4",
     poster: "../../public/AdminDashboardPoster.jpg",
     imageAlt: "Screenshot of the Add Product form",
   }

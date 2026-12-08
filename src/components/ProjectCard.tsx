@@ -81,18 +81,6 @@ function ProjectCard({ project, index }: Props) {
 
         {/* Links */}
         <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 font-mono text-[11px] uppercase tracking-[0.06em]">
-          <a
-            href={`/projects/${project.slug}`}
-            className="group inline-flex items-center gap-2 text-signal"
-          >
-            View details
-            <span
-              aria-hidden
-              className="transition-transform duration-300 group-hover:translate-x-1"
-            >
-              →
-            </span>
-          </a>
           {project.links.map((link) => (
             <a
               key={link.href}
