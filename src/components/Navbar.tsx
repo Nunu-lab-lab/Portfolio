@@ -139,7 +139,7 @@ function Navbar() {
         </ul>
 
         <a
-          href="/Nour_Mahmoud_Mekky_CV.pdf"
+          href="/Nour_Mohamed_Mekky_CV.pdf"
           download
           tabIndex={open ? 0 : -1}
           className="inline-flex h-11 w-full items-center justify-center bg-signal font-mono text-[11px]

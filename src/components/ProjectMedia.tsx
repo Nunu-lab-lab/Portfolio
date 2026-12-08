@@ -13,7 +13,6 @@ function ProjectMedia({ video, poster, image, alt }: Props) {
     () => window.matchMedia("(prefers-reduced-motion: reduce)").matches
   );
 
-  // play only while the video is on screen
   useEffect(() => {
     const el = ref.current;
     if (!el || reduce) return;
@@ -37,7 +36,7 @@ function ProjectMedia({ video, poster, image, alt }: Props) {
         playsInline
         preload="metadata"
         poster={poster}
-        controls={reduce} // reduced motion: no autoplay, show controls instead
+        controls={reduce}
         aria-label={alt}
         className="h-full w-full object-cover"
       >

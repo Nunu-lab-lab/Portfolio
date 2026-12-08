@@ -51,7 +51,7 @@ function Hero() {
                 {HERO_CONTENT.primaryAction}
               </a>
               <a
-                href="/Nour_Mahmoud_Mekky_CV.pdf"
+                href="/Nour_Mohamed_Mekky_CV.pdf"
                 download
                 className={`inline-flex h-11 items-center justify-center border border-[#463D57] px-6 font-mono text-[11px] uppercase tracking-[0.06em] text-[#EEE9F7] transition-colors hover:border-[#B98CFF] ${focusRing}`}
               >

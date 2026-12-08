@@ -9,7 +9,7 @@ const CONTACT_CONTENT = {
   whatsappLink:
     "https://wa.me/201025579748?text=" +
     encodeURIComponent("Hi Nour, I saw your portfolio and I'd like to talk."),
-  cvHref: "/Nour_Mahmoud_Mekky_CV.pdf",
+  cvHref: "/Nour_Mohamed_Mekky_CV.pdf",
   marquee: "LET'S BUILD",
 };
 

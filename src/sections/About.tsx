@@ -15,7 +15,7 @@ const ABOUT_CONTENT = {
     { label: "Status", value: "Open to roles" },
   ],
   portrait: {
-    src: "/Picture.jpeg",
+    src: "/Me.jpeg",
     alt: "Portrait of Nour",
     caption: "Fig. 01",
   },
